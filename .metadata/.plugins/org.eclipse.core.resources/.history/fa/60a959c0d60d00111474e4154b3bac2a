@@ -1,0 +1,7 @@
+#include "stm32F4xx_ll_bus.h"
+
+int main(){
+
+	LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOA);
+
+}

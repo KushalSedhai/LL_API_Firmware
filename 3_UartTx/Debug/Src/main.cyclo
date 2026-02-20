@@ -1,0 +1,14 @@
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h:409:22:LL_AHB1_GRP1_EnableClock	1
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h:1185:22:LL_APB1_GRP1_EnableClock	1
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h:273:22:LL_GPIO_SetPinMode	3
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h:556:22:LL_GPIO_SetAFPin_0_7	3
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:410:22:LL_USART_Enable	1
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:424:22:LL_USART_Disable	1
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:497:22:LL_USART_SetTransferDirection	2
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:850:22:LL_USART_ConfigCharacter	1
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:1020:22:LL_USART_SetBaudRate	2
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:1814:26:LL_USART_IsActiveFlag_TXE	1
+D:/workspace_STM/LL/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h:2426:22:LL_USART_TransmitData8	1
+../Src/main.c:8:5:main	2
+../Src/main.c:17:6:usart2_init	1
+../Src/main.c:41:6:usart2_write	2

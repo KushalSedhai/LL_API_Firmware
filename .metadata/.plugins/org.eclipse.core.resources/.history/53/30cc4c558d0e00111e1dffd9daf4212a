@@ -1,0 +1,27 @@
+#include "stm32f4xx_ll_bus.h"
+#include "stm32f4xx_ll_gpio.h"
+#include "stm32f4xx_ll_usart.h"
+
+void usart2_init(void);
+
+int main(){
+
+
+
+}
+
+
+void usart2_init(void){
+
+	//1. Enable clock for UART gpio
+	LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOA);
+
+	//2. Setup clock access for UART module
+
+	//3. Set mode for UART tx pin to alternate function
+
+	//4. Select uart alternate function type
+
+	//5. Configure UART protocol parameters
+
+}
